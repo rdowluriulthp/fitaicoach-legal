@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Data deletion — PrayPause</title>
+    <link rel="stylesheet" href="legal-shared.css" />
+  </head>
+  <body>
+    <div class="legal-shell">
+      <header class="legal-brand">
+        <div class="legal-brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="legal-brand-name">PrayPause</div>
+          <div class="legal-brand-tag">Legal</div>
+        </div>
+      </header>
+
+      <article class="legal-doc">
+        <h1>Data deletion instructions</h1>
+        <p class="effective"><strong>Last updated:</strong> [DATE]</p>
+
+        <h2>Delete data on this device (default today)</h2>
+        <ol>
+          <li>Open <strong>Settings</strong> (tab bar).</li>
+          <li>Scroll to <strong>Actions</strong> → <strong>Sign out</strong> (or equivalent “clear local data” if you add one).</li>
+          <li>
+            Confirm. This removes the <strong>local profile, prayers, moods, blocking stats, and community mock data</strong> from the
+            device for the current build.
+          </li>
+        </ol>
+        <p><strong>Uninstalling</strong> the app also removes local app storage (standard OS behavior).</p>
+
+        <h2>Delete cloud data (when you enable accounts / backend)</h2>
+        <p>When PrayPause offers <strong>accounts backed by a server</strong>, we will provide:</p>
+        <ul>
+          <li>An in-app <strong>“Delete my account”</strong> flow, <strong>or</strong></li>
+          <li>
+            A verified email request to <a href="mailto:privacy@yourdomain.com">privacy@yourdomain.com</a> with subject
+            <strong>“PrayPause data deletion”</strong>.
+          </li>
+        </ul>
+        <p>Include:</p>
+        <ul>
+          <li>The <strong>email address</strong> associated with your account</li>
+          <li>Approximate <strong>signup date</strong></li>
+          <li>Whether you use <strong>iOS or Android</strong></li>
+        </ul>
+        <p>
+          We will confirm and complete deletion within <strong>[30 days]</strong> unless we must retain limited records for
+          <strong>legal, tax, or fraud-prevention</strong> reasons (we will explain if so).
+        </p>
+
+        <h2>Purchases</h2>
+        <p>
+          <strong>Subscriptions</strong> are managed by <strong>Apple / Google</strong>. Deleting an account or app data does
+          <strong>not</strong> automatically cancel billing — cancel in <strong>App Store / Play</strong> subscription settings.
+        </p>
+
+        <h2>AI provider logs</h2>
+        <p>
+          Third-party APIs may retain <strong>short technical logs</strong> under their policies. We configure
+          <strong>minimal</strong> retention where possible.
+        </p>
+
+        <h2>Contact</h2>
+        <p>Questions: <a href="mailto:support@yourdomain.com">support@yourdomain.com</a></p>
+
+        <hr />
+
+        <p class="note">
+          Host at your <code>dataDeletion</code> URL and update <code>src/constants/legalUrls.ts</code>.
+        </p>
+      </article>
+
+      <footer class="legal-footer">PrayPause · Faith-centered prayer &amp; screen balance</footer>
+    </div>
+  </body>
+</html>
